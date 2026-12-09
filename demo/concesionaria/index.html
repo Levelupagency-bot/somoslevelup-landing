@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Una concesionaria, con el sistema — recorrido con datos de ejemplo</title>
+<style>
+  :root{
+    --tinta:#111314; --gris:#5b6167; --linea:#e2e5e8; --acento:#0f4c3a;
+    --papel:#ffffff; --suave:#f6f7f8; --aviso:#8a4b0f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6}
+  .marco{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 40px;border-bottom:1px solid var(--linea)}
+  .marca{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin:0 0 28px}
+  h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;max-width:20ch}
+  .bajada{font-size:19px;color:var(--gris);max-width:58ch;margin:0}
+  .ejemplo{display:inline-block;margin-top:26px;font-size:14px;color:var(--gris);
+    background:var(--suave);border:1px solid var(--linea);border-radius:6px;padding:6px 12px}
+  .parte{padding:56px 0 8px}
+  .parte > h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin:0 0 6px}
+  .parte > p{color:var(--gris);max-width:60ch;margin:0}
+  .escena{padding:40px 0;border-bottom:1px solid var(--linea)}
+  .escena:last-child{border-bottom:0}
+  .cuando{font-variant-numeric:tabular-nums;font-size:14px;color:var(--gris);margin:0 0 4px}
+  .escena h3{font-size:clamp(22px,2.8vw,28px);line-height:1.25;letter-spacing:-.01em;margin:0 0 12px;max-width:34ch}
+  .escena p{margin:0 0 10px;max-width:64ch}
+  .escena p.nota{font-size:15px;color:var(--gris)}
+  figure{margin:22px 0 0}
+  figure a{display:block;border:1px solid var(--linea);border-radius:10px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(17,19,20,.04),0 8px 28px rgba(17,19,20,.06)}
+  figure img{display:block;width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--gris);margin-top:10px;max-width:70ch}
+  .cierre{margin:56px 0 0;padding:44px 0 80px;border-top:1px solid var(--linea)}
+  .cierre h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.01em;margin:0 0 14px;max-width:26ch}
+  .cierre p{max-width:60ch;margin:0 0 10px}
+  .cierre .invita{font-weight:600;color:var(--acento);margin-top:20px}
+  footer{font-size:13px;color:var(--gris);padding:0 0 48px}
+  @media (max-width:640px){
+    body{font-size:16px}
+    header{padding:48px 0 32px}
+    .escena{padding:32px 0}
+    figure a{border-radius:8px}
+  }
+  .boton{display:inline-block;background:var(--acento);color:#fff;text-decoration:none;
+    font-weight:600;border-radius:8px;padding:14px 22px}
+  .chica{display:none}
+  @media (max-width:900px){
+    figure a.grande{display:none}
+    .chica{display:flex;flex-direction:column;gap:12px;max-width:520px}
+  }
+  @media (max-width:640px){ .chica{margin:0 -16px} }
+</style>
+</head>
+<body>
+<div class="marco">
+
+<header>
+  <p class="marca">Level Up · AIMA</p>
+  <h1>Una concesionaria, con el sistema</h1>
+  <p class="bajada">Una semana de diciembre. Un salón multimarca, tres vendedores y las consultas que entran a cualquier
+    hora, también cuando nadie puede atender. Así queda registrada cada una, quién la tiene y qué sigue.</p>
+  <p class="ejemplo">Los nombres, los autos y las conversaciones son de ejemplo.</p>
+</header>
+
+<section class="parte">
+  <h2>Cuando la consulta llega bien</h2>
+  <p>Tres consultas que entran cuando nadie puede atender, y no se pierden. Las atiende Lia, el agente de
+    inteligencia artificial del sistema: contesta por mensaje, pregunta como un vendedor y le pasa la consulta a una persona.</p>
+</section>
+
+<article class="escena">
+  <p class="cuando">Sábado, 21:38</p>
+  <h3>Escribe un sábado a la noche. El martes a las 10 está en el salón.</h3>
+  <p>Rodrigo vio una Amarok publicada y quiere saber cuánto le toman su Hilux 2014. Lo cuenta en una nota de voz.
+    Lia no le tira un número: le explica que la tasación se hace en el salón, mirándola, y le propone acercarse.
+    Él elige el martes a la mañana, Lia le ofrece el turno de las 10 y la visita queda en la agenda, a cargo de Luciana.</p>
+  <p>En la ficha queda lo que contó, cada dato con la frase de la que salió.</p>
+  <figure>
+    <a class="grande" href="capturas/e1-rodrigo.png"><img src="capturas/e1-rodrigo.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Rodrigo Benítez: nota de voz sobre la Hilux 2014, visita el martes a las 10, y la ficha con el modelo y el usado a entregar, cada uno con la frase del cliente."></a>
+    <div class="chica">
+      <a href="capturas/celular/e1-charla.png"><img src="capturas/celular/e1-charla.png" width="1012" height="1364" loading="lazy" alt="Charla con Rodrigo, con su nota de voz y la visita del martes a las 10"></a>
+      <a href="capturas/celular/e1-ficha.png"><img src="capturas/celular/e1-ficha.png" width="612" height="980" loading="lazy" alt="Responsable Luciana y la ficha de Rodrigo, cada dato con su frase"></a>
+    </div>
+    <figcaption>Hasta la nota de voz queda escrita en la conversación.</figcaption>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Martes, 11:40</p>
+  <h3>Los vendedores están en el salón. La consulta no espera.</h3>
+  <p>Marisa pregunta por el plan canje. Lia averigua lo que un vendedor averiguaría: qué modelo tiene en mente, qué
+    entrega y para cuándo lo necesita. Cuando la consulta está completa, queda a cargo de Diego, que maneja el plan
+    canje, y le escribe por donde ella pidió.</p>
+  <figure>
+    <a class="grande" href="capturas/e2-marisa.png"><img src="capturas/e2-marisa.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Marisa Ferreyra: plan canje, un Gol Trend 2016 para entregar y marzo como fecha; la ficha con cada dato y su frase."></a>
+    <div class="chica">
+      <a href="capturas/celular/e2-charla.png"><img src="capturas/celular/e2-charla.png" width="1012" height="1324" loading="lazy" alt="Charla con Marisa sobre el usado y para cuándo"></a>
+      <a href="capturas/celular/e2-ficha.png"><img src="capturas/celular/e2-ficha.png" width="612" height="1072" loading="lazy" alt="Responsable Diego y la ficha de Marisa"></a>
+    </div>
+    <figcaption>Plan canje, un Gol Trend 2016 para entregar, para marzo: anotado, con fecha y con sus palabras.</figcaption>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Viernes, 18:20</p>
+  <h3>Quiere la Ranger de contado y la necesita en 15 días. La ficha se completa mientras charla.</h3>
+  <p>Hernán quiere la Ranger XLS, la paga de contado, no entrega nada y la necesita en 15 días. Con Lia activa, todo eso
+    queda en la ficha sin que nadie lo cargue. Sofía le manda el presupuesto desde el sistema: queda en la
+    conversación, con su hora y marcado como envío manual.</p>
+  <figure>
+    <a class="grande" href="capturas/e3-hernan.png"><img src="capturas/e3-hernan.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Hernán Quiroga: presupuesto enviado por Sofía, y la ficha con los cuatro datos marcados como dichos por el cliente."></a>
+    <div class="chica">
+      <a href="capturas/celular/e3-charla.png"><img src="capturas/celular/e3-charla.png" width="1012" height="1324" loading="lazy" alt="Charla con Hernán y el presupuesto enviado a mano"></a>
+      <a href="capturas/celular/e3-ficha.png"><img src="capturas/celular/e3-ficha.png" width="612" height="1072" loading="lazy" alt="Responsable Sofía y los cuatro datos de Hernán"></a>
+    </div>
+    <figcaption>Cuatro datos, cuatro frases del cliente.</figcaption>
+  </figure>
+</article>
+
+<section class="parte">
+  <h2>Cuando se cae</h2>
+  <p>Estas pasan todas las semanas. La diferencia es que ahora quedan a la vista.</p>
+</section>
+
+<article class="escena">
+  <p class="cuando">Jueves, 20:05</p>
+  <h3>Pidió precio y no volvió.</h3>
+  <p>«Cuánto sale el Cronos». Lia le pregunta si lo busca para uso particular o para trabajar con aplicación, porque hay
+    varias versiones y el precio cambia según cuál. Carlos no contesta más. No se borra ni se olvida: queda en el embudo
+    con lo que preguntó y cuándo, para retomarlo con contexto.</p>
+  <figure>
+    <a class="grande" href="capturas/e4-carlos.png"><img src="capturas/e4-carlos.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Carlos Ibarra: preguntó el precio del Cronos y no respondió la repregunta."></a>
+    <div class="chica">
+      <a href="capturas/celular/e4-charla.png"><img src="capturas/celular/e4-charla.png" width="1012" height="624" loading="lazy" alt="Carlos pregunta el precio y no responde la repregunta"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Lunes, 19:15</p>
+  <h3>Dejó de contestar con la vendedora adentro.</h3>
+  <p>Vanina consulta por la SW4 y entrega una Ecosport 2018. Pregunta cuánto le toman la suya; Luciana entra a la
+    charla y le explica por qué el número sale viéndola. Desde entonces, silencio. En el embudo sigue figurando con su
+    responsable y con la fecha de su último movimiento.</p>
+  <figure>
+    <a class="grande" href="capturas/e5-vanina.png"><img src="capturas/e5-vanina.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Vanina Ledesma: la respuesta de Luciana sobre la tasación de la Ecosport, y después nada."></a>
+    <div class="chica">
+      <a href="capturas/celular/e5-charla.png"><img src="capturas/celular/e5-charla.png" width="1012" height="1200" loading="lazy" alt="La respuesta de Luciana a Vanina, y después nada"></a>
+      <a href="capturas/celular/e5-responsable.png"><img src="capturas/celular/e5-responsable.png" width="612" height="124" loading="lazy" alt="Responsable: Luciana"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Domingo, 20:50</p>
+  <h3>Nadie le contestó.</h3>
+  <p>Julián quiere cambiar su Partner 2015 por un Territory. Lia lo atiende hasta que pregunta cuánto se la toman:
+    esa respuesta es del equipo, la conversación queda con Lia pausada, y el domingo a la noche no había nadie. Igual
+    queda registrada, con cada mensaje y su hora. El lunes aparece en «Sin responder», ordenado por cuánto lleva esperando. Si pasan 2 horas sin
+    respuesta, el sistema avisa al responsable (o al dueño, si todavía no tiene); a las 5 horas, al dueño. Los avisos
+    corren de 9 a 21.</p>
+  <figure>
+    <a class="grande" href="capturas/e6-julian.png"><img src="capturas/e6-julian.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Julián Peralta: su última pregunta, sobre cuánto le toman la Partner, sin respuesta."></a>
+    <div class="chica">
+      <a href="capturas/celular/e6-estado.png" style="max-width:150px"><img src="capturas/celular/e6-estado.png" width="274" height="94" loading="lazy" alt="Bot pausado"></a>
+      <a href="capturas/celular/e6-charla.png"><img src="capturas/celular/e6-charla.png" width="1012" height="1004" loading="lazy" alt="La última pregunta de Julián, sin respuesta"></a>
+    </div>
+  </figure>
+</article>
+
+<section class="parte">
+  <h2>Lo que ve cada uno</h2>
+  <p>El vendedor sabe qué hacer primero. El dueño sabe dónde está cada consulta.</p>
+</section>
+
+<article class="escena">
+  <h3>«Hoy»: abrir el sistema y saber por dónde empezar.</h3>
+  <p>Las visitas del día, lo que quedó sin responder ordenado por espera, y las consultas calientes con el motivo.</p>
+  <figure>
+    <a class="grande" href="capturas/hoy.png"><img src="capturas/hoy.png" width="2880" height="1800" loading="lazy"
+      alt="Pantalla Hoy: citas del día, consultas sin responder y leads calientes."></a>
+    <div class="chica">
+      <a href="capturas/celular/hoy-citas.png"><img src="capturas/celular/hoy-citas.png" width="1024" height="304" loading="lazy" alt="La cita de hoy"></a>
+      <a href="capturas/celular/hoy-sin-responder.png"><img src="capturas/celular/hoy-sin-responder.png" width="1024" height="866" loading="lazy" alt="Consultas sin responder, ordenadas por espera"></a>
+      <a href="capturas/celular/hoy-calientes.png"><img src="capturas/celular/hoy-calientes.png" width="1024" height="268" loading="lazy" alt="Consultas calientes con el motivo"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <h3>La agenda: qué hay cada día de la semana.</h3>
+  <p>Visitas al salón, firmas y presentaciones, cada una con el nombre de quien la pidió.</p>
+  <figure>
+    <a class="grande" href="capturas/agenda.png"><img src="capturas/agenda.png" width="2880" height="1800" loading="lazy"
+      alt="Agenda semanal con visitas al salón, una firma y una presentación de plan canje."></a>
+    <div class="chica">
+      <a href="capturas/celular/agenda-mar-mie.png"><img src="capturas/celular/agenda-mar-mie.png" width="734" height="1242" loading="lazy" alt="Las visitas del martes y del miércoles"></a>
+      <a href="capturas/celular/agenda-jue-vie.png"><img src="capturas/celular/agenda-jue-vie.png" width="732" height="1242" loading="lazy" alt="La firma del jueves y la presentación del viernes"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <h3>El embudo: quién tiene cada consulta y hace cuánto.</h3>
+  <p>Se filtra por vendedor o por lo que todavía no tiene responsable.</p>
+  <figure>
+    <a class="grande" href="capturas/pipeline.png"><img src="capturas/pipeline.png" width="2880" height="1800" loading="lazy"
+      alt="Embudo por etapas con cada consulta, su responsable y el tiempo desde el último movimiento."></a>
+    <div class="chica">
+      <a href="capturas/celular/embudo-filtro.png"><img src="capturas/celular/embudo-filtro.png" width="906" height="78" loading="lazy" alt="Filtro por vendedor o sin asignar"></a>
+      <a href="capturas/celular/embudo-columna.png"><img src="capturas/celular/embudo-columna.png" width="576" height="1032" loading="lazy" alt="Etapa Calificado, con responsable y tiempo de cada consulta"></a>
+    </div>
+  </figure>
+</article>
+
+<section class="cierre">
+  <h2>Cada consulta registrada, con responsable y con lo que sigue.</h2>
+  <p>Lia es opcional. Si no la activás, las consultas entran igual al sistema y las atiende el equipo, desde el panel
+    o desde el celular del negocio: lo que se contesta en el teléfono también queda registrado.</p>
+  <p class="invita">¿Querés ver cómo sería en tu negocio?</p>
+  <p><a class="boton" href="https://wa.me/5493482583784?text=Hola%2C%20quiero%20contarles%20qu%C3%A9%20necesito%20(vengo%20de%20la%20web)">Contanos qué necesitás por WhatsApp</a></p>
+</section>
+
+</div>
+<footer class="marco">Level Up · AIMA. Recorrido armado con datos de ejemplo.</footer>
+</body>
+</html>
