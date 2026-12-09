@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Recorrido con datos de ejemplo: cómo queda registrada cada consulta de un concesionario de maquinaria agrícola, quién la tiene y qué sigue.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un concesionario de maquinaria agrícola, con el sistema">
+<meta property="og:description" content="Recorrido con datos de ejemplo: cada consulta registrada, con responsable y con lo que sigue.">
+<meta property="og:image" content="https://www.somoslevelup.com/og.jpg">
+<title>Un concesionario de maquinaria, con el sistema — recorrido con datos de ejemplo</title>
+<style>
+  :root{
+    --tinta:#111314; --gris:#5b6167; --linea:#e2e5e8; --acento:#0f4c3a;
+    --papel:#ffffff; --suave:#f6f7f8; --aviso:#8a4b0f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6}
+  .marco{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 40px;border-bottom:1px solid var(--linea)}
+  .marca{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin:0 0 28px}
+  h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;max-width:20ch}
+  .bajada{font-size:19px;color:var(--gris);max-width:58ch;margin:0}
+  .ejemplo{display:inline-block;margin-top:26px;font-size:14px;color:var(--gris);
+    background:var(--suave);border:1px solid var(--linea);border-radius:6px;padding:6px 12px}
+  .parte{padding:56px 0 8px}
+  .parte > h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin:0 0 6px}
+  .parte > p{color:var(--gris);max-width:60ch;margin:0}
+  .escena{padding:40px 0;border-bottom:1px solid var(--linea)}
+  .escena:last-child{border-bottom:0}
+  .cuando{font-variant-numeric:tabular-nums;font-size:14px;color:var(--gris);margin:0 0 4px}
+  .escena h3{font-size:clamp(22px,2.8vw,28px);line-height:1.25;letter-spacing:-.01em;margin:0 0 12px;max-width:34ch}
+  .escena p{margin:0 0 10px;max-width:64ch}
+  .escena p.nota{font-size:15px;color:var(--gris)}
+  figure{margin:22px 0 0}
+  figure a{display:block;border:1px solid var(--linea);border-radius:10px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(17,19,20,.04),0 8px 28px rgba(17,19,20,.06)}
+  figure img{display:block;width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--gris);margin-top:10px;max-width:70ch}
+  .cierre{margin:56px 0 0;padding:44px 0 80px;border-top:1px solid var(--linea)}
+  .cierre h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.01em;margin:0 0 14px;max-width:26ch}
+  .cierre p{max-width:60ch;margin:0 0 10px}
+  .cierre .invita{font-weight:600;color:var(--acento);margin-top:20px}
+  footer{font-size:13px;color:var(--gris);padding:0 0 48px}
+  @media (max-width:640px){
+    body{font-size:16px}
+    header{padding:48px 0 32px}
+    .escena{padding:32px 0}
+    figure a{border-radius:8px}
+  }
+  .boton{display:inline-block;background:var(--acento);color:#fff;text-decoration:none;
+    font-weight:600;border-radius:8px;padding:14px 22px}
+  .chica{display:none}
+  @media (max-width:900px){
+    figure a.grande{display:none}
+    .chica{display:flex;flex-direction:column;gap:12px;max-width:520px}
+  }
+  @media (max-width:640px){ .chica{margin:0 -16px} }
+</style>
+</head>
+<body>
+<div class="marco">
+
+<header>
+  <p class="marca">Level Up · AIMA</p>
+  <h1>Un concesionario de maquinaria agrícola, con el sistema</h1>
+  <p class="bajada">Una semana de diciembre, en plena siembra. Un predio multimarca en Reconquista, tres vendedores y
+    las consultas que entran a cualquier hora. Así queda registrada cada una, quién la tiene y qué sigue.</p>
+  <p class="ejemplo">Los nombres, las máquinas y las conversaciones son de ejemplo.</p>
+</header>
+
+<section class="parte">
+  <h2>Cuando la consulta llega bien</h2>
+  <p>Tres consultas que entran cuando nadie puede atender, y no se pierden. Las atiende Lia, el agente de
+    inteligencia artificial del sistema: contesta por mensaje, pregunta como un vendedor y le pasa la consulta a una persona.</p>
+</section>
+
+<article class="escena">
+  <p class="cuando">Domingo, 21:40</p>
+  <h3>Escribe cuando termina de sembrar. El martes a las 9 alguien está en su campo.</h3>
+  <p>Walter vio un John Deere 6145J publicado. Lia le contesta como un vendedor del rubro: para qué labor lo quiere,
+    cuántas hectáreas trabaja, si entrega algo. Tiene un Massey para entregar y no lo puede mover porque está sembrando:
+    la visita para tasarlo queda en la agenda, en un turno libre, a cargo de Luciana.</p>
+  <p>En la ficha queda lo que contó, cada dato con la frase de la que salió.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e1-walter.png"><img src="/demo/maquinaria-agricola/capturas/e1-walter.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Walter Schaller: nota de voz sobre el Massey 1185, visita al campo el martes a las 9, y la ficha con máquina, hectáreas y permuta, cada una con la frase del cliente."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e1-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e1-charla.png" width="1012" height="1288" loading="lazy" alt="Charla con Walter, con su nota de voz y la visita del martes a las 9"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/e1-ficha.png"><img src="/demo/maquinaria-agricola/capturas/celular/e1-ficha.png" width="612" height="1180" loading="lazy" alt="Responsable Luciana y la ficha de Walter, cada dato con su frase"></a>
+    </div>
+    <figcaption>Hasta la nota de voz queda escrita en la conversación.</figcaption>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Martes, 11:40</p>
+  <h3>Los vendedores están en el predio. La consulta no espera.</h3>
+  <p>Marcela pregunta por cosechadoras usadas porque su marido está en el campo. Lia averigua lo que un vendedor
+    averiguaría: hectáreas, cultivos, si ya tienen cabezal, cómo lo piensan pagar y para cuándo. Cuando la consulta
+    está completa, queda a cargo de Diego.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e2-marcela.png"><img src="/demo/maquinaria-agricola/capturas/e2-marcela.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Marcela Rinaldi: 600 hectáreas, canje de granos y el resto financiado, para antes del girasol; la ficha con cada dato y su frase."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e2-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e2-charla.png" width="1012" height="1372" loading="lazy" alt="Charla con Marcela sobre cómo pagar y para cuándo"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/e2-ficha.png"><img src="/demo/maquinaria-agricola/capturas/celular/e2-ficha.png" width="612" height="1366" loading="lazy" alt="Responsable Diego y la ficha de Marcela"></a>
+    </div>
+    <figcaption>Canje de granos, el resto financiado, antes del girasol: anotado, con fecha y con sus palabras.</figcaption>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Viernes, 18:20</p>
+  <h3>Un contratista la necesita en 15 días. La ficha se completa mientras charla.</h3>
+  <p>Sergio quiere la Metalfor 7035 para los barbechos, la paga de contado y la necesita en 15 días. Con Lia activa, todo eso
+    queda en la ficha sin que nadie lo cargue. Sofía le manda el presupuesto desde el sistema: queda en la conversación,
+    con su hora y marcado como envío manual.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e3-sergio.png"><img src="/demo/maquinaria-agricola/capturas/e3-sergio.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Sergio Bravo: presupuesto enviado por Sofía, y la ficha con los cinco datos marcados como dichos por el cliente."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e3-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e3-charla.png" width="1012" height="1372" loading="lazy" alt="Charla con Sergio y el presupuesto enviado a mano"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/e3-ficha.png"><img src="/demo/maquinaria-agricola/capturas/celular/e3-ficha.png" width="612" height="1260" loading="lazy" alt="Responsable Sofía y los cinco datos de Sergio"></a>
+    </div>
+    <figcaption>Cinco datos, cinco frases del cliente.</figcaption>
+  </figure>
+</article>
+
+<section class="parte">
+  <h2>Cuando se cae</h2>
+  <p>Estas pasan todas las semanas. La diferencia es que ahora quedan a la vista.</p>
+</section>
+
+<article class="escena">
+  <p class="cuando">Jueves, 20:05</p>
+  <h3>Pidió precio y no volvió.</h3>
+  <p>«Cuánto sale la sembradora Agrometal». Lia le pregunta para cuántas hectáreas, porque hay dos y el precio cambia
+    mucho. Darío no contesta más. No se borra ni se olvida: queda en el embudo con lo que preguntó y cuándo, para
+    retomarlo con contexto.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e4-dario.png"><img src="/demo/maquinaria-agricola/capturas/e4-dario.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Darío Ferrero: preguntó el precio de la sembradora y no respondió la repregunta."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e4-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e4-charla.png" width="1012" height="588" loading="lazy" alt="Darío pregunta el precio y no responde la repregunta"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Lunes, 19:15</p>
+  <h3>Dejó de contestar con la vendedora adentro.</h3>
+  <p>Claudio quiere la 9670 y entrega una Vassalli. Pregunta cuánto le toman la suya; Luciana entra a la charla y le
+    explica por qué el número sale viéndola. Desde entonces, silencio. En el embudo sigue figurando con su
+    responsable y con los días que lleva sin moverse.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e5-claudio.png"><img src="/demo/maquinaria-agricola/capturas/e5-claudio.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Claudio Ruffino: la respuesta de Luciana sobre la tasación de la Vassalli, y después nada."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e5-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e5-charla.png" width="1012" height="1204" loading="lazy" alt="La respuesta de Luciana a Claudio, y después nada"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/e5-responsable.png"><img src="/demo/maquinaria-agricola/capturas/celular/e5-responsable.png" width="612" height="124" loading="lazy" alt="Responsable: Luciana"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <p class="cuando">Domingo, 21:10</p>
+  <h3>Nadie le contestó.</h3>
+  <p>Fabio quiere saber cuánto le toman el Deutz antes de mover el tractor. Esta consulta estaba con Lia apagada, para que la
+    atienda el equipo, y el domingo a la noche no había nadie. Igual queda registrada, con cada mensaje y su hora. El lunes aparece en «Sin responder», ordenado por cuánto lleva esperando. Si
+    pasan 2 horas sin respuesta, el sistema avisa al responsable (o al dueño, si todavía no tiene); a las 5 horas, al
+    dueño. Los avisos corren de 9 a 21.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/e6-fabio.png"><img src="/demo/maquinaria-agricola/capturas/e6-fabio.png" width="2880" height="1800" loading="lazy"
+      alt="Conversación con Fabio Gerber: su última pregunta, sobre la tasación del Deutz, sin respuesta."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/e6-estado.png" style="max-width:150px"><img src="/demo/maquinaria-agricola/capturas/celular/e6-estado.png" width="274" height="94" loading="lazy" alt="Bot pausado"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/e6-charla.png"><img src="/demo/maquinaria-agricola/capturas/celular/e6-charla.png" width="1012" height="550" loading="lazy" alt="Los tres mensajes de Fabio sin respuesta"></a>
+    </div>
+  </figure>
+</article>
+
+<section class="parte">
+  <h2>Lo que ve cada uno</h2>
+  <p>El vendedor sabe qué hacer primero. El dueño sabe dónde está cada consulta.</p>
+</section>
+
+<article class="escena">
+  <h3>«Hoy»: abrir el sistema y saber por dónde empezar.</h3>
+  <p>Las visitas del día, lo que quedó sin responder ordenado por espera, y las consultas calientes con el motivo.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/hoy.png"><img src="/demo/maquinaria-agricola/capturas/hoy.png" width="2880" height="1800" loading="lazy"
+      alt="Pantalla Hoy: citas del día, consultas sin responder y leads calientes."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/hoy-citas.png"><img src="/demo/maquinaria-agricola/capturas/celular/hoy-citas.png" width="1024" height="304" loading="lazy" alt="La cita de hoy"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/hoy-sin-responder.png"><img src="/demo/maquinaria-agricola/capturas/celular/hoy-sin-responder.png" width="1024" height="726" loading="lazy" alt="Consultas sin responder, ordenadas por espera"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/hoy-calientes.png"><img src="/demo/maquinaria-agricola/capturas/celular/hoy-calientes.png" width="1024" height="284" loading="lazy" alt="Consultas calientes con el motivo"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <h3>La agenda: qué hay cada día de la semana.</h3>
+  <p>Visitas al campo y al predio, cada una con el nombre de quien la pidió.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/agenda.png"><img src="/demo/maquinaria-agricola/capturas/agenda.png" width="2880" height="1800" loading="lazy"
+      alt="Agenda semanal con visitas al campo, al predio y una propuesta de canje."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/agenda.png"><img src="/demo/maquinaria-agricola/capturas/celular/agenda.png" width="1052" height="1226" loading="lazy" alt="Las visitas de lunes a miércoles"></a>
+    </div>
+  </figure>
+</article>
+
+<article class="escena">
+  <h3>El embudo: quién tiene cada consulta y hace cuánto.</h3>
+  <p>Se filtra por vendedor o por lo que todavía no tiene responsable.</p>
+  <figure>
+    <a class="grande" href="/demo/maquinaria-agricola/capturas/pipeline.png"><img src="/demo/maquinaria-agricola/capturas/pipeline.png" width="2880" height="1800" loading="lazy"
+      alt="Embudo por etapas con cada consulta, su responsable y el tiempo desde el último movimiento."></a>
+    <div class="chica">
+      <a href="/demo/maquinaria-agricola/capturas/celular/embudo-filtro.png"><img src="/demo/maquinaria-agricola/capturas/celular/embudo-filtro.png" width="906" height="78" loading="lazy" alt="Filtro por vendedor o sin asignar"></a>
+      <a href="/demo/maquinaria-agricola/capturas/celular/embudo-columna.png"><img src="/demo/maquinaria-agricola/capturas/celular/embudo-columna.png" width="576" height="1158" loading="lazy" alt="Etapa Calificado, con responsable y tiempo de cada consulta"></a>
+    </div>
+  </figure>
+</article>
+
+<section class="cierre">
+  <h2>Cada consulta registrada, con responsable y con lo que sigue.</h2>
+  <p>Lia es opcional. Si no la activás, las consultas entran igual al sistema y las atiende el equipo, desde el panel
+    o desde el celular del negocio: lo que se contesta en el teléfono también queda registrado.</p>
+  <p class="invita">¿Querés ver cómo sería en tu negocio?</p>
+  <p><a class="boton" href="https://wa.me/5493482583784?text=Hola%2C%20quiero%20contarles%20qu%C3%A9%20necesito%20(vengo%20de%20la%20web)">Contanos qué necesitás por WhatsApp</a></p>
+</section>
+
+</div>
+<footer class="marco">Level Up · AIMA — Reconquista, Santa Fe. Recorrido armado con datos de ejemplo.</footer>
+</body>
+</html>
